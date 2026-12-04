@@ -1,4 +1,4 @@
-# [nfse-nacional]
+# [nfse-publico]
 
 Projeto em estudo, aberto em público. A intenção é construir uma biblioteca em Rust
 para montar, validar e assinar a DPS da NFS-e Nacional.
