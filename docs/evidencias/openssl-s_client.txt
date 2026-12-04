@@ -1,0 +1,256 @@
+(verificado em 03/12/2026):
+Connecting to 189.9.177.22
+depth=3 C=US, O=Internet Security Research Group, CN=ISRG Root X1
+verify return:1
+depth=2 C=US, O=ISRG, CN=Root YR
+verify return:1
+depth=1 C=US, O=Let's Encrypt, CN=YR1
+verify return:1
+depth=0 CN=adn.producaorestrita.nfse.gov.br
+verify return:1
+CONNECTED(000001F0)
+---
+Certificate chain
+ 0 s:CN=adn.producaorestrita.nfse.gov.br
+   i:C=US, O=Let's Encrypt, CN=YR1
+   a:PKEY: RSA, 4096 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Oct 17 08:23:48 2026 GMT; NotAfter: Jan 15 08:23:47 2027 GMT
+ 1 s:C=US, O=Let's Encrypt, CN=YR1
+   i:C=US, O=ISRG, CN=Root YR
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Sep  3 00:00:00 2025 GMT; NotAfter: Sep  2 23:59:59 2028 GMT
+ 2 s:C=US, O=ISRG, CN=Root YR
+   i:C=US, O=Internet Security Research Group, CN=ISRG Root X1
+   a:PKEY: RSA, 4096 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: May 13 00:00:00 2026 GMT; NotAfter: Sep  2 23:59:59 2032 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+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
+-----END CERTIFICATE-----
+subject=CN=adn.producaorestrita.nfse.gov.br
+issuer=C=US, O=Let's Encrypt, CN=YR1
+---
+Acceptable client certificate CA names
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=CODESIGNING, CN=AC VALID-JUS CODESIGNING v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC CERTISIGN-JUS G5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC FENACOR RFB
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC PRODESP RFB v1
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC DIGITALSIGN ACP G2
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CACB RFB G2
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC LINK CD
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC PREMIUM CERTIFICADORA DIGITAL CD
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora SERPRO v4
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC DIGITAL MAIS
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC ONLINE RFB v5
+C=GB, ST=Greater Manchester, L=Salford, O=Comodo CA Limited, CN=AAA Certificate Services
+C=BR, O=ICP-Brasil, OU=DigitalSign Certificacao Digital Ltda, CN=AC DIGITALSIGN G2
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, OU=CSPB-7, CN=AC SOLUTI SPB v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SOLUTI SSL EV G4
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final v6 - HOM
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC CERTMAIS CD
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC A DIGIFORTE RFB
+C=BR, O=ICP-Brasil, OU=ORDEM DOS ADVOGADOS DO BRASIL CONSELHO FEDERAL, CN=AC OAB G3
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Certisign RFB G5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora de Defesa
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC PLANO DIGITAL CD
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=Autoridade Certificadora SERPRORFBv6 - Hom
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final v6
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS SSL
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC CERTDATA BRASIL
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC CERTIPE CD
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC A R A CERTIFICACAO DIGITAL v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC Secretaria da Receita Federal do Brasil v4
+C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v10
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=Autoridade Certificadora da Presidencia da Republica v6
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Notarial RFB G4
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SSL, CN=AC VALID-JUS SSL v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC CERTBANK
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SEFAZCE
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora da Justica v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS CODESIGNING
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC SOLUTI Multipla TIMESTAMPING v5
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC FCDL SC v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC Certisign G7
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC DOCCLOUD
+C=BR, O=ICP-Brasil, OU=SINCOR-SP - Sindicato dos Corretores de Seguros no Estado de SP, CN=AC SINCOR G4
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla G8
+C=BR, O=ICP-Brasil, OU=AC DIGITAL MAIS, CN=AC DIGITAL MULTIPLA G1
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Instituto Fenacon G3
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC LINK RFB v2
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora ZAPSIGN
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla CodeSigning
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC PRODESP SP
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC MULT v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC CERTISIGN-JUS G6
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SINCOR RFB G5
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla G7
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SSL, CN=AC CERTISIGN-JUS SSL G6
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID BRASIL SSL
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID BRASIL v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC VALID-JUS v5
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora PRIMECERT
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC INTERCERT v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SERASA SSL EV V3
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC DOCCLOUD RFB v2
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SAFEWEB CD
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora INFOCOMEX
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CONSULTI BRASIL RFB
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora PROCERTI
+C=BR, O=ICP-Brasil, OU=CSPB-6, CN=AC VALID SPB v5
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Multipla SSL
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC INFOCO DIGITAL v5
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Certisign Tempo G2
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC SENHA DIGITAL BRASIL
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Prodemge RFB
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SIC RFB
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC MAXIMUS TECNOLOGIA E EVENTOS v5 G2
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SERASA SSL EV V4
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SDI
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SOLUTI RFB V5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC DIGITALSIGN RFB G2
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC SEGURA ID v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID BRASIL CODESIGNING
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SERASA RFB v5
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC CERTIFICA MINAS v5
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC PRIME v5
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora SAFE-ID BRASIL
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., OU=CSPB-2, CN=AC Certisign SPB G6
+C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v11
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=Autoridade Certificadora SERPRO v5 - HOM
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC ONLINE BRASIL v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=CODESIGNING, CN=AC SOLUTI-JUS CODESIGNING v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC SIG BRASIL
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SAFEWEB TIMESTAMPING
+C=BR, O=ICP-Brasil, CN=SERASA CD SSL V5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SOLUTI v5
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC MAXIMUS TECNOLOGIA E EVENTOS v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL EV G4
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL EV G3
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SAFEWEB RFB v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=Autoridade Certificadora do SERPRO SSLv1
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC SERPRO-JUS v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Imprensa Oficial SP RFB G5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SINCOR RIO RFB G2
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora NACIONAL
+C=BR, OU=AC SyngularID, O=ICP-Brasil, CN=AC SyngularID Multipla
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Instituto Fenacon RFB G3
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC SOLUTI Multipla v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v11, CN=AC VALID CODE SIGNING
+C=BR, O=ICP-Brasil, CN=SERASA Certificadora Digital v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=AC VALID V12
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SOLUTI SSL EV G3
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC EGBA RFB
+C=BR, O=ICP-Brasil, OU=Instituto Nacional de Metrologia Qualidade e Tecnologia INMETRO, CN=AC Soluti OM-BR
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC FCDL SC v5 G2
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC SOLUTI-JUS v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SSL, CN=AC SOLUTI-JUS SSL v5
+C=BR, O=ICP-Brasil, OU=AC PRODESP SP, CN=AC PRODESP v1
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SyngularID
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC DIGITALSIGN RFB G3
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SAFETECH CD
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC REDE IDEIA CD
+C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v5
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC EGBA Multipla G2
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC ACD v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC Certisign ICP-Brasil SSL G2
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC VALID SSL EV
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=SERASA Autoridade Certificadora Principal v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=CODESIGNING, CN=AC CERTISIGN-JUS CODESIGNING G6
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora ALTERNATIVE
+C=BR, O=ICP-Brasil, OU=CSPB-1, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final SSLv2 - Hom
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC SEMPRE CD
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora BRASIL CERTEC
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SAFEWEB
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC CCN COMPANHIA CERTIFICADORA NACIONAL v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC PRODEMGE RFB G4
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC DIGISEC v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC VALID v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SERASA SSL EV V2
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora DIGITAL CERTY
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC REDE BRASIL v5 G2
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC SOLUTI Multipla v5 G2
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v10, CN=AC SOLUTI SSL EV G2
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final v6 - Hom
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC CERTFACIL v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v6, CN=Instituto Nacional de Metrologia Qualidade e Tecnologia INMETRO
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora da Justica v5, OU=SMIME, CN=AC SERASA-JUS v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC VALID RFB v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=Autoridade Certificadora SERPRORFBv5
+C=BR, O=ICP-Brasil, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora INVIA
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC BR RFB G4
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC QUALITYCERT v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC CNDL RFB v3
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC CACB CD
+C=BR, O=ICP-Brasil, OU=AC SAFEWEB, CN=AC META CERTIFICADO DIGITAL CD
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=AC SOLUTI v5 G2
+C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v12
+C=BR, O=ICP-Brasil, OU=CSPB-1, OU=Servico Federal de Processamento de Dados - SERPRO, CN=Autoridade Certificadora do SERPRO Final SSL
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v12, CN=Autoridade Certificadora SERPRO v5
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5 G2, CN=AC CERTIFICA ANAPOLIS v5 G2
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC CERTIFICA ANAPOLIS v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC REDE IDEIA RFB
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC SIC BRASIL
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=Autoridade Certificadora do SERPRORFB SSLv2 - Hom
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora VALID - AC VALID v5, CN=AC VALID PLUS TIMESTAMPING
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC SEMPRE RFB v2
+C=BR, O=ICP-Brasil, OU=CSPB-4, CN=SERASA Autoridade Certificadora v5
+C=BR, O=ICP-Brasil, OU=Secretaria da Receita Federal do Brasil - RFB, CN=AC Imprensa Oficial SP RFB SSL
+C=BR, O=ICP-Brasil, OU=Certisign Certificadora Digital S.A., CN=AC Instituto Fenacon G4
+C=BR, O=ICP-Brasil, OU=AC SOLUTI v5, CN=AC REDE BRASIL v5
+C=BR, O=ICP-Brasil, OU=Autoridade Certificadora Raiz Brasileira v5, CN=Autoridade Certificadora da Presidencia da Republica v5
+C=BR, O=ICP-Brasil, OU=Instituto Nacional de Tecnologia da Informacao - ITI, CN=Autoridade Certificadora Raiz Brasileira v12
+Requested Signature Algorithms: RSA+SHA256:RSA-PSS+SHA256:ECDSA+SHA256:RSA+SHA384:RSA-PSS+SHA384:ECDSA+SHA384:RSA+SHA512:RSA-PSS+SHA512:ECDSA+SHA512
+Shared Requested Signature Algorithms: RSA+SHA256:RSA-PSS+SHA256:ECDSA+SHA256:RSA+SHA384:RSA-PSS+SHA384:ECDSA+SHA384:RSA+SHA512:RSA-PSS+SHA512:ECDSA+SHA512
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Peer Temp Key: X25519, 253 bits
+---
+SSL handshake has read 25925 bytes and written 1666 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_CHACHA20_POLY1305_SHA256
+Protocol: TLSv1.3
+Server public key is 4096 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+189F0000:error:0A000410:SSL routines:ssl3_read_bytes:ssl/tls alert handshake failure:../openssl-3.5.7/ssl/record/rec_layer_s3.c:918:SSL alert number 40

@@ -1,0 +1,12 @@
+# Certificados e chaves: nunca versionar
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.pdf
+# Rust
+/target
+docs/fontes/
+docs/evidencias/resumo-manual-ia.txt
