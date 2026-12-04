@@ -31,15 +31,43 @@ Status possíveis: Aceita | Pendente | Descartada
 ## ADR-002: Escopo e diferencial do projeto
 
 **Status:** Pendente
+**Data:** 04/12/2026
 
+**Contexto:** o emissor oficial já é gratuito, então preciso saber se há projeto
+equivalente e qual seria o diferencial.
 
-**Contexto:** o emissor oficial já é gratuito, então preciso de um diferencial.
+**Pesquisa (realizada em 04/12/2026):**
+- crates.io, termos: nfse, nfs-e, dps, nfe, icp-brasil
+- GitHub, termos: nfse, nfs-e, nfse nacional, sefin nacional
 
-**Proposta (não decidida):** biblioteca e CLI open source em Rust que monta, valida, assina e envia a DPS.
+| Projeto | Linguagem | Última atividade | Padrão nacional? | Monta | Valida XSD | Assina | Envia |
+|---|---|---|---|---|---|---|---|
+| [fiscal-nfse 0.1.2](https://crates.io/crates/fiscal-nfse/0.1.2) | Rust | (preencher) | Sim (DPS 1.01, com IBS/CBS) | Sim (XML como texto) | Não mencionado | Sim (segundo o README) | Sim (segundo o README) |
 
-**Falta:** pesquisar no crates.io e GitHub se já existe algo equivalente. Registrar o que existe, a data da pesquisa e a diferença.
+**Fonte da tabela:** README e documentação do crate. Não li o código nem executei.
 
-**Consequência:** só vira "Aceita" depois da pesquisa.
+**Resultado parcial:** existe ao menos um crate em Rust para o leiaute nacional DPS 1.01.
+Ele cobre, segundo a documentação, montagem, assinatura e envio. A documentação não
+menciona validação contra XSD.
+
+**Decisão:** pendente. Opções:
+1. Contribuir com o fiscal-nfse (por exemplo, validação XSD, se ele não tiver).
+2. Manter o projeto próprio, com diferencial claro.
+3. Estudar o código dele para confirmar as pistas antes de decidir.
+
+**Diferencial possível (não decidido):** validação contra XSD oficial,
+documentação das evidências, tratamento seguro do certificado.
+
+**Limites da pesquisa:** busca por nome e descrição. Pode haver projetos com outros nomes.
+
+**Consequência:** só viro "Aceita" depois de verificar licença, atividade e se há
+validação XSD.
+
+**Diferencial possível (não decidido):** foco exclusivo na NFS-e Nacional, com
+validação contra o XSD oficial e assinatura documentadas passo a passo, e registro
+das evidências de cada decisão.
+**Base:** leitura dos READMEs de 2 projetos. Código não analisado, 4 projetos
+ainda por avaliar.
 
 ---
 

@@ -28,6 +28,8 @@
 - [ ] Abrir `DPS_v1.01.xsd` e anotar o elemento principal e o `Id`
 - [ ] Pesquisar no crates.io e GitHub: `nfse`, `nfs-e`, `dps`
 - [ ] Pesquisar opções de certificado A1 (sem comprar ainda)
+- [ ] Ver no repositório do fiscal-nfse: data do último commit, licença, se tem validação XSD
+- [ ] Procurar no manual e anexos: `sha1`, `rsa-sha`, `SignatureMethod`
 
 ## Critério para encerrar a Fase 0
 - [ ] ADR-001 a ADR-003 com status definido (aceita, pendente ou descartada)
@@ -42,3 +44,7 @@ Itens em aberto não impedem o encerramento, desde que estejam registrados como 
 - Estrutura da DPS confirmada no XSD: DPS > infDPS + ds:Signature (opcional no XSD).
 - Próximo passo: ler em tiposComplexos_v1.01.xsd o atributo `Id` do TCInfDPS,
   e em tiposSimples_v1.01.xsd os valores aceitos de TVerNFSe e o targetNamespace.
+
+
+- Existe ao menos um crate Rust para o leiaute nacional (fiscal-nfse). A comparação
+  e a decisão de escopo estão em `docs/decisoes.md` (ADR-002).
