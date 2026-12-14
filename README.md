@@ -9,17 +9,23 @@ para montar, validar e assinar a DPS da NFS-e Nacional.
 ## O que foi verificado
 
 Ao acessar `adn.producaorestrita.nfse.gov.br` sem certificado de cliente
-(verificado em 29/11/2026):
+(verificado em 04/12/2026):
 
+- O Firefox mostrou `SSL_ERROR_HANDSHAKE_FAILURE_ALERT` ao abrir o Swagger;
 - `curl` terminou com erro de TLS (`SEC_E_ILLEGAL_MESSAGE`);
 - `openssl s_client` mostrou que o servidor negocia TLS 1.3, pede certificado
-  de cliente com uma lista de autoridades aceitas, todas da ICP-Brasil, e
-  encerra a conexão com `handshake failure` (alert 40) quando não há certificado;
+  de cliente com uma lista de autoridades aceitas, entre elas da ICP-Brasil, e
+  encerra a conexão com `handshake failure` (alert 40) quando não há certificado.
 
-**Leitura do autor:** parece ser mTLS com certificado ICP-Brasil. É uma conclusão
-minha a partir das evidências, não uma informação da documentação oficial.
+O host testado é o módulo de municípios do ADN. Segundo o manual (p. 11), esse
+ambiente é voltado a municípios conveniados.
 
-Evidências em `docs/evidencias/`. Decisão em `docs/decisoes.md`.
+Outro host, `sefin.producaorestrita.nfse.gov.br`, respondeu `403 - Forbidden`
+no navegador, o que é um comportamento diferente. Não investiguei além disso.
+
+**Leitura do autor:** no ADN, parece ser mTLS com certificado ICP-Brasil. É uma conclusão minha a partir das evidências, não uma informação da documentação oficial. Não vale para o SEFIN, que não testei a fundo.
+
+Evidências em [docs/evidencias](docs/evidencias/). Decisões em [docs/decisoes.md](docs/decisoes.md). Fontes em [docs/fontes.md](docs/fontes.md).
 
 ## O que já se sabe sobre a DPS
 
@@ -29,12 +35,19 @@ atributo `versao` e, nesta ordem: `infDPS` (obrigatório) e `Signature`
 
 ## O que ainda não se sabe
 
-- O endpoint e o formato de envio da emissão da DPS.
-- O algoritmo de assinatura exigido (hipótese: RSA-SHA256, não confirmada).
+- O endpoint e o formato de envio da emissão da DPS (talvez seja outro host, não o módulo de municípios).
+- O algoritmo de assinatura. As pistas se contradizem (RSA-SHA1 e RSA-SHA256) e nenhuma foi confirmada em fonte oficial.
 - Se existe certificado de teste.
-- Se já existe projeto equivalente em Rust.
+- Como este projeto se compara aos que já existem. Análise parcial no [ADR-002](docs/decisoes.md), feita só pelos READMEs, sem ler o código.
 
 ## Plano
+
+## Projetos relacionados
+
+- fiscal-nfse (Rust): https://crates.io/crates/fiscal-nfse
+- dfe (Rust): https://crates.io/crates/dfe
+
+Descritos só a partir dos READMEs. Não li o código.
 
 | Fase | Objetivo | Precisa de certificado? |
 |---|---|---|

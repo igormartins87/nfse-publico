@@ -5,7 +5,7 @@
 **Última atualização:** 01/12/2026
 
 ## Resultado até agora
-- O ambiente de Produção Restrita exige mTLS com certificado ICP-Brasil (ADR-001).
+- No ADN (módulo municípios), o handshake é recusado sem certificado de cliente (ADR-001). Interpretação como mTLS ICP-Brasil: leitura do autor. SEFIN: 403, não investigado.
 - Não possuo certificado. A Fase 1 não depende dele.
 - O manual baixado é voltado a municípios e não descreve a emissão da DPS.
 
@@ -13,7 +13,7 @@
 
 | # | Pergunta | Status | Confiança | Onde está |
 |---|---|---|---|---|
-| 1 | O ambiente de teste exige certificado? | Respondida | Confirmado | ADR-001 |
+| 1 | O ADN (municípios) aceita conexão sem certificado de cliente? | Respondida (só ADN) | Confirmado (handshake recusado); leitura como mTLS é do autor | ADR-001 |
 | 2 | Existe certificado de teste/homologação? | Em aberto | Não encontrei no Manual ADN | ADR-003 |
 | 3 | Qual o endpoint de emissão da DPS? | Em aberto | Não está no Manual ADN | fontes.md |
 | 4 | Qual a URL base da API de emissão? | Em aberto | Swagger inacessível sem certificado | fontes.md |
@@ -48,3 +48,9 @@ Itens em aberto não impedem o encerramento, desde que estejam registrados como 
 
 - Existe ao menos um crate Rust para o leiaute nacional (fiscal-nfse). A comparação
   e a decisão de escopo estão em `docs/decisoes.md` (ADR-002).
+
+  ## Parei aqui (04/12/2026)
+
+- Feito: Fase 0 publicada, com evidências do ADN.
+- Falta: analisar 4 READMEs (ADR-002), testar curl/openssl no SEFIN.
+- Próximo passo técnico: Fase 1 (Id do TCInfDPS, TVerNFSe, targetNamespace, XML à mão, xmllint).
