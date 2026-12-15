@@ -54,7 +54,7 @@ Descritos só a partir dos READMEs. Não li o código.
 | 0 | Escopo e leitura | Não |
 | 1 | Montar a DPS e validar contra os XSD | Não |
 | 2 | Assinar o XML | Não (certificado de teste local) |
-| 3 | Enviar ao ambiente de testes | Sim |
+| 3 | Enviar ao o servidor do ADN que acessei | Sim |
 | 4 | CLI e interface | Não |
 
 ## Aviso fiscal

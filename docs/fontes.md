@@ -18,6 +18,17 @@ Para reproduzir a pesquisa, procure os documentos abaixo na página oficial:
 | Anexo I: DPS/NFS-e — Produção Restrita | 1.01 (20261124) |
 | Manual dos Municípios — API ADN | 2.1 (20261123) |
 
+### Trechos citados
+
+**Manual dos Municípios, API ADN, v2.1**, seção 1.6 (Ambiente de Produção Restrita), p. (confirmar no PDF):
+
+> Foi disponibilizado um ambiente destinado a realização de testes das API´s do ADN por parte dos municípios conveniados:
+> Link para produção restrita Swagger: https://adn.producaorestrita.nfse.gov.br/municipios/docs/index.html
+
+
+Uso neste projeto: indica que o ambiente de testes do ADN é voltado a
+municípios conveniados. Não diz, por si só, qual endereço quem emite a DPS deve usar.
+
 **Limite:** este arquivo registra o nome da página, mas ainda não contém sua
 URL direta nem os nomes exatos dos arquivos baixados. Esses dados podem ser
 acrescentados após conferência.
