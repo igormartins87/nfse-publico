@@ -48,7 +48,7 @@ documentação oficial ou com um teste reproduzível.
 | Afirmação encontrada | Situação neste projeto | Próxima verificação |
 |---|---|---|
 | Assinatura envelopada com referência a `<infDPS>` | Pista. O XSD permite `Signature` como elemento irmão de `infDPS`, mas isso, sozinho, não confirma qual elemento deve ser assinado. | Manual oficial ou exemplo oficial de XML assinado |
-| Uso de RSA-SHA-1 | Pista; há outra hipótese, RSA-SHA256, ainda sem confirmação oficial. | Procurar `sha1`, `rsa-sha`, `SignatureMethod` e `Algorithm=` no manual e nos anexos |
+| Uso de RSA-SHA-1 | Pista; há outra hipótese, RSA-SHA256, ainda sem confirmação oficial. O `xmldsig-core-schema.xsd` do pacote XSD (importado por `DPS_v1.01.xsd`) não fixa o algoritmo: pesquisado por `sha1`, `sha256`, `rsa-sha` e `c14n`, não traz nenhum; os atributos `Algorithm` são `anyURI` obrigatório, sem valor fixo ou padrão (verificado em 18/12/2026). Ou seja, o XSD não resolve a questão. | Procurar `sha1`, `rsa-sha`, `SignatureMethod` e `Algorithm=` no manual e nos anexos (ainda não feito) ||
 | Compressão gzip antes do envio | Pista | Manual da API de emissão, ainda não localizado |
 | Chave de acesso de 50 dígitos | Pista | Anexo I |
 | Transporte REST | Pista | Manual da API de emissão |
